@@ -1,0 +1,34 @@
+/* ========================= */
+/* VERSION TABLETTE */
+/* ========================= */
+
+/* En tablette, on garde la même largeur générale */
+section.engagements {
+    width: 85%;
+}
+
+/* Les engagements passent de 4 par ligne à 2 par ligne */
+section.engagements section.liste-engagements {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px 60px;
+}
+
+/* On enlève l’apparence carte si tu veux un rendu plus proche de la maquette tablette */
+section.engagements article.engagement {
+    border: none;
+    background-color: transparent;
+    padding: 10px 20px;
+    min-height: auto;
+}
+
+/* Icônes légèrement plus grandes en tablette */
+section.engagements article.engagement i {
+    font-size: 2.5rem;
+    margin-bottom: 12px;
+}
+
+/* Texte un peu plus compact */
+section.engagements article.engagement p {
+    max-width: 220px;
+    margin: 0 auto;
+}

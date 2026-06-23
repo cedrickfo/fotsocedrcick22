@@ -1,0 +1,196 @@
+/* ========================= */
+/* VERSION MOBILE */
+/* ========================= */
+
+header.entete {
+    min-height: 430px;
+}
+
+header.entete figure.logo img {
+    width: 150px;
+}
+
+header.entete nav.navigation ul {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    justify-content: center;
+    gap: 15px;
+}
+
+header.entete nav.navigation li:last-child {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+header.entete nav.navigation a {
+    font-size: 0.65rem;
+}
+
+header.entete nav.navigation a.bouton {
+    display: inline-block;
+    padding: 8px 18px;
+}
+
+header.entete section.hero {
+    width: 90%;
+    margin: 45px auto 0;
+    text-align: center;
+}
+
+header.entete section.contenu-hero h1 {
+    font-size: 2.3rem;
+}
+
+header.entete section.contenu-hero p {
+    max-width: 280px;
+    margin: 0 auto;
+}
+
+section.engagements {
+    width: 85%;
+}
+
+section.engagements section.liste-engagements {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+}
+
+section.engagements article.engagement {
+    display: grid;
+    grid-template-columns: 45px 1fr;
+    column-gap: 15px;
+
+    text-align: left;
+    border: none;
+    background-color: transparent;
+    padding: 0;
+    min-height: auto;
+}
+
+section.engagements article.engagement i {
+    grid-row: 1 / 3;
+    font-size: 2rem;
+    margin: 0;
+}
+
+section.engagements article.engagement h3 {
+    margin: 0 0 5px;
+    font-size: 0.75rem;
+}
+
+section.engagements article.engagement p {
+    margin: 0;
+    font-size: 0.75rem;
+}
+
+section.chiffres section.liste-chiffres {
+    width: 95%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+}
+
+section.chiffres article.chiffre {
+    border-right: 1px solid rgba(59, 42, 28, 0.2);
+    padding: 0 5px;
+}
+
+section.chiffres article.chiffre:last-child {
+    border-right: none;
+}
+
+section.chiffres article.chiffre div.icon {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 5px;
+}
+
+section.chiffres article.chiffre div.icon i {
+    font-size: 1.5rem;
+}
+
+section.chiffres article.chiffre div.icon p {
+    text-align: center;
+}
+
+section.chiffres article.chiffre div.icon strong {
+    font-size: 1.1rem;
+}
+
+section.chiffres article.chiffre div.icon span {
+    font-size: 0.6rem;
+}
+
+section.chiffres article.chiffre > p {
+    font-size: 0.6rem;
+}
+
+section.carte section.liste-plats {
+    width: 85%;
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+section.carte article.plat:nth-child(2),
+section.carte article.plat:nth-child(3) {
+    display: none;
+}
+
+section.chef {
+    width: 85%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+section.chef article.presentation-chef {
+    padding-left: 0;
+}
+
+section.chef article.presentation-chef h2 {
+    font-size: 1rem;
+}
+
+section.chef article.presentation-chef p {
+    font-size: 0.7rem;
+}
+
+section.chef article.presentation-chef a.bouton {
+    font-size: 0.6rem;
+    padding: 8px 10px;
+}
+
+section.chef figure.photo-chef {
+    height: 145px;
+}
+
+footer.pied-page section.contenu-footer {
+    width: 85%;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    text-align: center;
+}
+
+footer.pied-page figure.logo-footer img {
+    width: 120px;
+    margin: 0 auto;
+}
+
+footer.pied-page h2 {
+    text-align: center;
+}
+
+footer.pied-page section.informations {
+    display: none;
+}
+
+footer.pied-page section.reseaux ul {
+    justify-content: center;
+}
+
+footer.pied-page p.copyright {
+    width: 85%;
+}
